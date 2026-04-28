@@ -1,65 +1,99 @@
-import Image from "next/image";
+import type { Metadata } from "next";
+import { Hero } from "@/components/Hero";
+import { HistorySection } from "@/components/HistorySection";
+import { SectionNav } from "@/components/SectionNav";
+import { SiteFooter } from "@/components/SiteFooter";
+import { SourcesList } from "@/components/SourcesList";
+import { Timeline } from "@/components/Timeline";
+import { Uncertainties } from "@/components/Uncertainties";
+import {
+  collectUncertainties,
+  getLastUpdated,
+  history,
+  sortedTimeline,
+} from "@/lib/content";
+import { SITE_URL } from "@/lib/site";
+import { FEATURE_SECTION_ID } from "@/types/history";
 
-export default function Home() {
+const TIMELINE_ID = "timeline";
+const SOURCES_ID = "sources";
+const NOTES_ID = "notes";
+
+export const metadata: Metadata = {
+  title: history.seo.title,
+  description: history.seo.description,
+  alternates: {
+    canonical: SITE_URL,
+  },
+  openGraph: {
+    title: history.seo.ogTitle,
+    description: history.seo.ogDescription,
+    url: SITE_URL,
+    type: "article",
+  },
+};
+
+export default function HomePage() {
+  const lastUpdated = getLastUpdated();
+  const uncertainties = collectUncertainties();
+  const timeline = sortedTimeline();
+
+  const navItems = [
+    ...history.sections.map((s) => ({ id: s.id, label: s.title })),
+    { id: TIMELINE_ID, label: "Timeline" },
+    { id: SOURCES_ID, label: "Sources" },
+  ];
+
+  const firstSectionId = history.sections[0]?.id ?? TIMELINE_ID;
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+    <>
+      <Hero
+        nameEn={history.hero.nameEn}
+        nameTh={history.hero.nameTh}
+        altSpellings={history.hero.altSpellings}
+        tagline={history.hero.tagline}
+        ctaHref={`#${firstSectionId}`}
+        ctaLabel="Read the history"
+        lastUpdated={lastUpdated}
+      />
+
+      <SectionNav items={navItems} />
+
+      <main id="main">
+        {history.sections.map((section) => {
+          const isFeature = section.id === FEATURE_SECTION_ID;
+          return (
+            <HistorySection
+              key={section.id}
+              section={section}
+              emphasis={isFeature}
+              eyebrow={isFeature ? "Centerpiece" : undefined}
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+          );
+        })}
+
+        <Timeline
+          id={TIMELINE_ID}
+          heading="Timeline"
+          description="Key events shaping Koh Kood, from the Chong settlement of the eastern mainland through the 1907 treaty to its modern administrative identity."
+          entries={timeline}
+        />
+
+        <Uncertainties
+          id={NOTES_ID}
+          heading="Editorial notes & uncertainties"
+          items={uncertainties}
+        />
+
+        <SourcesList
+          id={SOURCES_ID}
+          heading="Sources"
+          sources={history.sources}
+        />
       </main>
-    </div>
+
+      <SiteFooter lastUpdated={lastUpdated} />
+    </>
   );
 }

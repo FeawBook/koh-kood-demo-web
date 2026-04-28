@@ -1,26 +1,73 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fbfaf6;
+  --foreground: #0d1b1e;
+
+  /* Island palette. */
+  --color-sea-50: #ecf6fb;
+  --color-sea-100: #cfe6f1;
+  --color-sea-200: #9ecde2;
+  --color-sea-400: #4a9bbf;
+  --color-sea-600: #1f6789;
+  --color-sea-800: #0f3f56;
+  --color-sea-900: #082a3a;
+
+  --color-sand-50: #fbf6e9;
+  --color-sand-100: #f4ead0;
+  --color-sand-300: #e0c98a;
+  --color-sand-500: #b8954b;
+  --color-sand-700: #6e5827;
+
+  --color-forest-600: #2f6b3d;
+  --color-forest-800: #1b3f24;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --color-sea-50: var(--color-sea-50);
+  --color-sea-100: var(--color-sea-100);
+  --color-sea-200: var(--color-sea-200);
+  --color-sea-400: var(--color-sea-400);
+  --color-sea-600: var(--color-sea-600);
+  --color-sea-800: var(--color-sea-800);
+  --color-sea-900: var(--color-sea-900);
+  --color-sand-50: var(--color-sand-50);
+  --color-sand-100: var(--color-sand-100);
+  --color-sand-300: var(--color-sand-300);
+  --color-sand-500: var(--color-sand-500);
+  --color-sand-700: var(--color-sand-700);
+  --color-forest-600: var(--color-forest-600);
+  --color-forest-800: var(--color-forest-800);
+
+  --font-sans: var(--font-geist-sans), var(--font-thai), system-ui, sans-serif;
+  --font-thai: var(--font-thai), var(--font-geist-sans), system-ui, sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  /* Offset for the sticky in-page nav so anchors don't land under it. */
+  scroll-padding-top: 5rem;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), var(--font-thai), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Apply the Thai font as the primary face for any element marked lang="th",
+   with the Latin sans as a fallback for mixed content. */
+:lang(th) {
+  font-family: var(--font-thai), var(--font-geist-sans), system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

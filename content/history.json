@@ -1,0 +1,373 @@
+{
+  "seo": {
+    "title": "History of Koh Kood — From Chong Settlers to the 1907 Franco-Siamese Treaty",
+    "description": "How Koh Kood (Ko Kut) became Thai: Chong settlers, Vietnamese refugees, the 1893 Franco-Siamese crisis, the 1907 treaty, and the island today.",
+    "keywords": [
+      "Koh Kood history",
+      "Ko Kut history",
+      "เกาะกูด ประวัติ",
+      "Trat Thailand history",
+      "Franco-Siamese Treaty 1907",
+      "Paknam Incident 1893",
+      "Khlong Chao Waterfall",
+      "Anamkok waterfall Rama VI",
+      "Chong people Trat",
+      "Ong Chiang Sue",
+      "Thai island history",
+      "เกาะกูด ตราด"
+    ],
+    "ogTitle": "How Koh Kood Became Thai — A Short History",
+    "ogDescription": "Chong forest settlers, Vietnamese refugees, French gunboats, and a 1907 treaty: the unlikely story of Thailand's quietest eastern island."
+  },
+
+  "hero": {
+    "nameEn": "Koh Kood",
+    "nameTh": "เกาะกูด",
+    "tagline": "Thailand's eastern frontier — a 105 km² island whose modern history was settled by gunboats, treaties and a king's pen.",
+    "altSpellings": ["Ko Kut", "Ko Kood", "Koh Kut"]
+  },
+
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "titleTh": "ภาพรวม",
+      "summary": "An eastern outpost of Thailand, second-largest island in Trat, long protected from tourism by remoteness.",
+      "body": [
+        "Koh Kood (เกาะกูด, also romanised Ko Kut) is the easternmost inhabited island of Thailand, lying in the Gulf of Thailand off the coast of Trat Province, just a few kilometres from the maritime border with Cambodia.",
+        "Roughly 105 square kilometres in area, it is the second-largest island in Trat after Koh Chang and one of the larger islands in Thailand. For most of its modern history Koh Kood remained a quiet outpost of fishing villages, rubber and coconut plantations, and dense tropical forest — its remoteness shielding it from the rapid tourist development that reshaped neighbouring islands.",
+        "Today the island is administered as Ko Kut District, with a population of roughly 2,200, and is best known for its clear water, white-sand beaches, and forested interior fed by waterfalls that have been part of the island's story for more than a century."
+      ],
+      "highlights": [
+        "Easternmost inhabited island of Thailand, in Trat Province",
+        "~105 km² — second-largest island in Trat, after Koh Chang",
+        "Population ~2,200 (Ko Kut District)"
+      ]
+    },
+
+    {
+      "id": "etymology",
+      "title": "Etymology & Names",
+      "titleTh": "ชื่อและที่มา",
+      "summary": "เกาะกูด, romanised as Koh Kood or Ko Kut; meaning is local tradition, not firmly attested.",
+      "body": [
+        "The Thai name is เกาะกูด (Koh Kood / Ko Kut), where เกาะ (koh) means 'island'. The element 'kood' or 'kut' is most commonly explained in local tradition as referring to a type of coastal rattan or fern that grew abundantly on the island, although the precise origin is not firmly documented.",
+        "In English, 'Koh Kood', 'Ko Kut' and occasionally 'Koh Kut' are all in use. 'Ko Kut' follows the Royal Thai General System of Transcription (RTGS) and is the form used by Wikipedia and Thai government bodies, while 'Koh Kood' dominates tourism and travel writing."
+      ],
+      "highlights": [
+        {
+          "text": "The 'rattan/fern' etymology is widely repeated in travel writing but not attested in academic sources.",
+          "uncertain": true
+        }
+      ]
+    },
+
+    {
+      "id": "geography",
+      "title": "Geography & Natural Setting",
+      "titleTh": "ภูมิศาสตร์",
+      "summary": "Hilly, jungled island on the Cambodian frontier, with bays, mangroves and the Khlong Chao watershed.",
+      "body": [
+        "Koh Kood sits at roughly 11°39′N, 102°32′E in the Gulf of Thailand, about 80 km off the mainland coast of Trat. The island measures roughly 25 km north-to-south and 12 km at its widest, with a hilly, jungled interior rising to forested ridges and a coastline of bays, mangrove channels and coral-fringed beaches.",
+        "Several small streams cut across the island; the most significant is Khlong Chao, whose three-tiered waterfall is the island's best-known inland landmark. The island lies a short crossing from Cambodian waters, and its position on the maritime frontier — close to the contested Overlapping Claims Area in the Gulf of Thailand — has shaped its history far more than its size would suggest."
+      ],
+      "highlights": [
+        "~25 km north-to-south, ~12 km at its widest",
+        "Khlong Chao is the principal inland watershed",
+        "On the maritime frontier with Cambodia"
+      ]
+    },
+
+    {
+      "id": "early-settlement",
+      "title": "Early Inhabitants & Settlement",
+      "titleTh": "ผู้คนยุคแรก",
+      "summary": "Chong (Pearic-speaking Mon-Khmer) communities, then a slow drift of Thai, Khmer and Vietnamese settlers.",
+      "body": [
+        "The eastern coastal region of what is now Trat and Chanthaburi has been settled for at least two thousand years, and stone tools recovered from the mainland suggest very long human presence. The earliest documented inhabitants of the area were the Chong, a Pearic-speaking Mon-Khmer people who established communities in the eastern forests of present-day Chanthaburi, Trat and Rayong provinces. While the Chong heartland is on the mainland, they are generally considered the first peoples of the broader region into which Koh Kood was eventually drawn.",
+        "From the Rattanakosin period onward, the island's bays became seasonal stops on coastal trading routes between Siam, Cambodia and Vietnam. Migration onto Koh Kood itself was gradual: small groups of Thai mainlanders, ethnic Khmer fishers from the eastern shore, and Vietnamese refugees fleeing political upheaval in Vietnam during the late 18th and 19th centuries all left a mark on the island's mixed coastal communities."
+      ],
+      "highlights": [
+        "Chong people are the documented first peoples of the eastern Trat–Chanthaburi region",
+        {
+          "text": "Pre-1900 settlement specific to Koh Kood (vs. the wider Trat coast) is poorly documented in English-language sources.",
+          "uncertain": true
+        }
+      ]
+    },
+
+    {
+      "id": "franco-siamese",
+      "title": "The Franco-Siamese Conflict & the 1907 Treaty",
+      "titleTh": "วิกฤตการณ์ ร.ศ. ๑๑๒ และสนธิสัญญา พ.ศ. ๒๔๕๐",
+      "summary": "Gunboats on the Chao Phraya, French occupation of Trat, and the 1907 treaty that fixed Koh Kood as Thai — the most distinctive episode in the island's history.",
+      "body": [
+        "The single most consequential episode in Koh Kood's modern history is its role in the Franco-Siamese border settlement at the turn of the 20th century. By the early 1890s France was rapidly consolidating Indochina — Cochinchina, Annam, Tonkin and the protectorate over Cambodia — and looking to extend its claims west of the Mekong. Siam, in turn, was trying to hold its eastern marches together while balancing French and British pressure. Koh Kood, an obscure forested island far from Bangkok, sat directly on the new fault line.",
+        "On 13 July 1893, a French squadron — including the sloop *Inconstant* and the gunboat *Comète* — forced its way up the Chao Phraya River past the Siamese fort at Paknam, exchanged fire with the defenders, and dropped anchor with their guns trained on the Grand Palace. Known in Thai chronology as the 'Incident of Rattanakosin Era 112' (R.S. 112), the Paknam Incident opened the broader Franco-Siamese crisis of 1893. On 20 July the French delivered an ultimatum: Siam was to cede the territories east of the Mekong, pay an indemnity of three million francs (≈2.11 million baht), and accept French occupation of Chanthaburi as security.",
+        "The crisis escalated rather than ending. France would go on to occupy Chanthaburi from 1893, and from 1904 also Trat and the offshore islands — including Koh Kood — as further leverage in negotiations over the Cambodian provinces still controlled by Siam. For more than a decade the eastern Gulf was, in effect, a French-administered frontier, with French naval and customs detachments operating from the Trat coast.",
+        "The matter was finally resolved by the Franco-Siamese Treaty of 23 March 1907, signed in Bangkok by French minister Victor Collin de Plancy and Prince Devawongse Varoprakar, Siam's Foreign Minister. Under the 1907 treaty Siam ceded the Inner Cambodian provinces of Battambang, Siem Reap and Sisophon (Banteay Meanchey) to French Indochina; in exchange France withdrew from Trat and Dan Sai and recognised Siamese sovereignty over Trat's offshore islands, including Koh Kood. The treaty also abolished French extraterritorial jurisdiction over French Asian subjects in Siam and set up a joint commission to demarcate the new border on the ground.",
+        "The 1907 treaty largely fixed Thailand's modern eastern boundary and remains the legal foundation on which Koh Kood is recognised as Thai territory. After Cambodian independence in 1953, Cambodia inherited France's borders and the treaty has remained Phnom Penh's reference point as well — though disagreements over how the line continues into the sea persist. The waters around Koh Kood fall within the so-called Overlapping Claims Area (OCA), an undemarcated maritime zone of roughly 27,000 km² that Thailand and Cambodia have negotiated intermittently since the 1970s; this is a question of seabed rights and gas reserves, not of sovereignty over Koh Kood itself, which has not been seriously contested since 1907.",
+        "Locally, the legacy is visible in subtle ways: in the architecture and customs administration of mainland Trat, in maps that still date the eastern border to '1907', and in the way islanders speak of Koh Kood as a place that 'almost' became French — a near-miss that, as much as anything, defines the island's modern identity."
+      ],
+      "highlights": [
+        "13 July 1893 — Paknam Incident: French gunboats force the Chao Phraya, opening the crisis",
+        "1893–1907 — French occupation of Chanthaburi, then Trat and its offshore islands including Koh Kood",
+        "23 March 1907 — Franco-Siamese Treaty: Siam cedes Battambang, Siem Reap and Sisophon; France withdraws from Trat and recognises Koh Kood as Siamese"
+      ]
+    },
+
+    {
+      "id": "twentieth-century",
+      "title": "The Twentieth Century",
+      "titleTh": "ศตวรรษที่ ๒๐",
+      "summary": "Quiet decades of fishing, rubber, coconut and fruit — and slow development relative to Koh Chang.",
+      "body": [
+        "After 1907, Koh Kood settled into a long period of quiet rural life. With piracy in the eastern Gulf in decline, islanders turned to fishing and to the cultivation of rubber, coconut and tropical fruit — crops that still define much of the island's interior today.",
+        "Small fishing settlements at Ao Salat in the north and along the western bays grew slowly, supported by short-haul boats to the mainland at Trat and Khlong Yai. Unlike Koh Chang, which began to attract attention from Bangkok and from foreign visitors earlier, Koh Kood remained difficult to reach and had little tourist infrastructure for most of the century.",
+        "Through the postwar decades the island's economy continued to revolve around plantations, fisheries and a small civil presence of teachers, health workers and naval personnel near the Cambodian frontier."
+      ],
+      "highlights": [
+        "Rubber, coconut and fruit plantations replace piracy as the rural economy",
+        "Fishing villages at Ao Salat and along the western bays",
+        "Development consistently lagged behind neighbouring Koh Chang"
+      ]
+    },
+
+    {
+      "id": "modern-era",
+      "title": "The Modern Era",
+      "titleTh": "ยุคปัจจุบัน",
+      "summary": "Tourism arrives in the 1990s, district status in 2007, year-round catamarans, and an ecotourism positioning.",
+      "body": [
+        "Koh Kood's emergence as a tourist destination is recent. A local tourism industry began to take shape in the 1990s, with the first wave of bungalow operations along the western beaches. In 2007 — a century after the treaty that fixed its sovereignty — the island's three sub-districts were elevated into the new Ko Kut District, giving the island its own administrative identity within Trat Province.",
+        "Through the 2000s and 2010s, ferry and speedboat services from Laem Sok Pier on the Trat mainland were upgraded to year-round catamarans, paved roads were extended around the western coast, and a wave of small resorts and family-run bungalows opened along the most scenic bays.",
+        "Koh Kood is today positioned as one of Thailand's quieter island destinations and is frequently cited as a candidate for ecotourism, with local authorities and resorts emphasising low-rise development, mangrove conservation and a working fishing-village character that distinguishes it from its better-known neighbours."
+      ],
+      "highlights": [
+        "1990s — first organised tourism arrives",
+        "2007 — Ko Kut promoted to its own district within Trat",
+        "Positioned as a quieter, lower-rise alternative to Koh Chang"
+      ]
+    },
+
+    {
+      "id": "cultural-heritage",
+      "title": "Cultural Heritage",
+      "titleTh": "มรดกทางวัฒนธรรม",
+      "summary": "Khlong Chao Waterfall (with King Rama VI's W.P.R. inscription) and the village temples that anchor island life.",
+      "body": [
+        "Although Koh Kood has no monumental ruins, several sites tie the island's modern community life to its longer history. Khlong Chao Waterfall — the three-tiered fall a few kilometres inland from Khlong Chao Bay — is the most important of these.",
+        "According to the tradition repeated in Thai tourism sources, King Vajiravudh (Rama VI) visited Koh Kood in 1911 and bestowed on the falls the royal name 'Anamkok' (referring to Annam, the older Thai name for Vietnam) in memory of Ong Chiang Sue, a Vietnamese noble who had taken refuge in Siam during the reign of King Rama I in the late 18th century. A large rock at the falls is inscribed with the royal cypher 'W.P.R.' (for Vajiravudh Phra Rama, Rama VI), commemorating the visit.",
+        "The waterfall is therefore not only a natural landmark but a small monument to two threads of the island's story: the long Vietnamese diaspora in eastern Siam, and direct royal interest in the eastern frontier.",
+        "The island's living religious heart is its small Buddhist temples, which serve the village communities at Ao Salat, Ao Phrao and Khlong Chao. Among the most often-mentioned in travel writing is Wat Yai Khlong Chao (also written Wat Yai Klong Chao), the village temple near Khlong Chao Bay. Other sites visitors are commonly directed to include Wat Ao Salat in the northern fishing village and the seated Buddha at Wat Ao Phrao. Together with the waterfall, these temples are the main points where the island's everyday life and its history meet."
+      ],
+      "highlights": [
+        "Khlong Chao Waterfall — three tiers, ~10 m high, fed year-round",
+        "'W.P.R.' royal inscription on a rock at the falls (King Rama VI)",
+        {
+          "text": "The 1911 date for Rama VI's visit and the 'Anamkok' naming comes from Thai tourism / travel writing rather than from primary archival material; the on-site inscription itself is well attested.",
+          "uncertain": true
+        },
+        {
+          "text": "Founding dates and detailed histories of Wat Yai Khlong Chao and the other village temples are not well documented in English-language sources.",
+          "uncertain": true
+        }
+      ]
+    }
+  ],
+
+  "timeline": [
+    {
+      "year": "Pre-13th c.",
+      "sortKey": 1200,
+      "label": "Chong communities settle eastern Trat",
+      "description": "Chong (Pearic-speaking Mon-Khmer) people establish forest communities across present-day Trat, Chanthaburi and Rayong — the cultural region into which Koh Kood is later drawn.",
+      "sourceIds": ["s6", "s7"],
+      "uncertain": true
+    },
+    {
+      "year": "Late 1700s",
+      "sortKey": 1784,
+      "label": "Vietnamese refugees take asylum in Siam",
+      "description": "Ong Chiang Sue and other Vietnamese refugees seek the protection of King Rama I, founder of the Chakri dynasty. Their memory will later be inscribed onto Koh Kood's landscape.",
+      "sourceIds": ["s11"]
+    },
+    {
+      "year": "13 July 1893",
+      "sortKey": 18930713,
+      "label": "Paknam Incident",
+      "description": "French gunboats force passage up the Chao Phraya, opening the Franco-Siamese crisis (R.S. 112). Siam cedes territories east of the Mekong and accepts French occupation of Chanthaburi as security.",
+      "sourceIds": ["s4", "s5"]
+    },
+    {
+      "year": "1893–1907",
+      "sortKey": 18930714,
+      "label": "French occupation of Chanthaburi and Trat",
+      "description": "France occupies Chanthaburi from 1893, and from 1904 also Trat and its offshore islands — including Koh Kood — as leverage in border negotiations.",
+      "sourceIds": ["s3", "s8"]
+    },
+    {
+      "year": "23 March 1907",
+      "sortKey": 19070323,
+      "label": "Franco-Siamese Treaty signed",
+      "description": "Signed in Bangkok by French minister Victor Collin de Plancy and Prince Devawongse: Siam cedes Battambang, Siem Reap and Sisophon; France withdraws from Trat and recognises Siamese sovereignty over Koh Kood.",
+      "sourceIds": ["s3"]
+    },
+    {
+      "year": "1911",
+      "sortKey": 19110000,
+      "label": "King Rama VI visits Koh Kood",
+      "description": "King Vajiravudh (Rama VI) visits the island, names the main falls 'Anamkok' in memory of Ong Chiang Sue, and leaves the 'W.P.R.' rock inscription at Khlong Chao.",
+      "sourceIds": ["s9", "s10"],
+      "uncertain": true
+    },
+    {
+      "year": "Early–mid 20th c.",
+      "sortKey": 19500000,
+      "label": "Plantation and fishing economy",
+      "description": "Island life centres on fishing villages and on rubber, coconut and fruit plantations; development consistently lags behind Koh Chang.",
+      "sourceIds": ["s1"]
+    },
+    {
+      "year": "1990s",
+      "sortKey": 19950000,
+      "label": "First organised tourism",
+      "description": "Small bungalow operations open along the western beaches; the local tourism industry begins to take shape.",
+      "sourceIds": ["s1"]
+    },
+    {
+      "year": "2007",
+      "sortKey": 20070000,
+      "label": "Ko Kut becomes its own district",
+      "description": "Koh Kood's three sub-districts are elevated into the new Ko Kut District within Trat Province, giving the island its modern administrative identity.",
+      "sourceIds": ["s2"]
+    },
+    {
+      "year": "2000s–2020s",
+      "sortKey": 20200000,
+      "label": "Year-round access and ecotourism positioning",
+      "description": "Year-round catamaran services from Laem Sok Pier, road improvements around the western coast, and a slow expansion of low-rise resorts under an ecotourism banner.",
+      "sourceIds": ["s1", "s12"]
+    }
+  ],
+
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ko Kut",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ko_Kut",
+      "accessedDate": "2026-04-28"
+    },
+    {
+      "id": "s2",
+      "title": "Ko Kut district",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ko_Kut_district",
+      "accessedDate": "2026-04-28"
+    },
+    {
+      "id": "s3",
+      "title": "Franco-Siamese Treaty of 1907",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Franco-Siamese_Treaty_of_1907",
+      "accessedDate": "2026-04-28"
+    },
+    {
+      "id": "s4",
+      "title": "1893 Franco-Siamese crisis",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/1893_Franco-Siamese_crisis",
+      "accessedDate": "2026-04-28"
+    },
+    {
+      "id": "s5",
+      "title": "Paknam incident",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paknam_incident",
+      "accessedDate": "2026-04-28"
+    },
+    {
+      "id": "s6",
+      "title": "Pearic peoples",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pearic_peoples",
+      "accessedDate": "2026-04-28"
+    },
+    {
+      "id": "s7",
+      "title": "Chanthaburi province (Chong settlement context)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chanthaburi_province",
+      "accessedDate": "2026-04-28"
+    },
+    {
+      "id": "s8",
+      "title": "Trat province",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Trat_province",
+      "accessedDate": "2026-04-28"
+    },
+    {
+      "id": "s9",
+      "title": "Khlong Chao Waterfall",
+      "publisher": "Tourism Authority of Thailand — Thailand Tourism Directory",
+      "url": "https://thailandtourismdirectory.go.th/en/attraction/104598",
+      "accessedDate": "2026-04-28"
+    },
+    {
+      "id": "s10",
+      "title": "Koh Kood Waterfalls, Ancient Trees, Battleship Mountain",
+      "publisher": "Explore Koh Chang",
+      "url": "https://explorekohchang.com/koh-kood/things-to-do-in-koh-kood/koh-kood-waterfalls-walks/",
+      "accessedDate": "2026-04-28"
+    },
+    {
+      "id": "s11",
+      "title": "Annam Nikaya Buddhism on Vietnamese Style in Thailand: History and Development",
+      "publisher": "International Journal of Multidisciplinary in Cultures & Religions Studies (TCI ThaiJO)",
+      "url": "https://so04.tci-thaijo.org/index.php/ijmcr/article/download/248384/168896",
+      "accessedDate": "2026-04-28"
+    },
+    {
+      "id": "s12",
+      "title": "The Thai Resort Island at the Center of a Simmering Territorial Dispute With Cambodia",
+      "publisher": "The Diplomat",
+      "url": "https://thediplomat.com/2025/04/the-thai-resort-island-at-the-center-of-a-simmering-territorial-dispute-with-cambodia/",
+      "accessedDate": "2026-04-28"
+    }
+  ],
+
+  "imageNotes": [
+    {
+      "section": "overview",
+      "need": "Aerial of Koh Kood's western coastline showing forested interior and turquoise bays",
+      "status": "gap"
+    },
+    {
+      "section": "geography",
+      "need": "Map of Trat Province and the eastern Gulf showing Koh Kood relative to Koh Chang and the Cambodian coast — OpenStreetMap (ODbL) or custom Mapbox/Leaflet preferred",
+      "status": "gap"
+    },
+    {
+      "section": "franco-siamese",
+      "need": "Period engraving or photograph of the Paknam Incident / French gunboats on the Chao Phraya, 1893 — likely available on Wikimedia Commons (verify PD-status)",
+      "status": "gap"
+    },
+    {
+      "section": "franco-siamese",
+      "need": "Schematic map of the 1907 territorial exchange (Inner Cambodia ceded by Siam ↔ Trat & islands returned by France)",
+      "status": "gap"
+    },
+    {
+      "section": "cultural-heritage",
+      "need": "Khlong Chao Waterfall and the inscribed 'W.P.R.' rock commemorating King Rama VI's visit — original photography preferred",
+      "status": "gap"
+    },
+    {
+      "section": "cultural-heritage",
+      "need": "Exterior of Wat Yai Khlong Chao (village temple)",
+      "status": "gap"
+    }
+  ]
+}
